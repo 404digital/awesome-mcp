@@ -56,6 +56,7 @@
 ## MCP 服务端(MCP Server)
 
 ### 编程开发
+- [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)：MIT JavaScript 本地 stdio 服务；4 个工具用于搜索/检查 197 项带日期的接口元数据、生成未发送的请求预览及可选执行。源码安装与规划免费，数据检索须自备预付费 Key；默认关闭付费执行、进程预算为 0（估计值不是账单上限）。[官网与接入文档](https://socialmediascraper.org/docs/) · [费用说明](https://socialmediascraper.org/pricing/)。
 - [jvm-mcp-server](https://github.com/xzq-xu/jvm-mcp-server) : 基于Arthas的JVM监控MCP服务器实现，提供了一个给ai监控和分析Java进程的mcp。
 - [mcp-dbutils](https://github.com/donghao1393/mcp-dbutils): MCP Database Utilities 是一个多功能的 MCP 服务，它使您的 AI 能够通过统一的连接配置安全地访问各种类型的数据库（SQLite、MySQL、PostgreSQL 等）进行数据分析。
 
